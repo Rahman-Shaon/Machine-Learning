@@ -45,14 +45,36 @@ a = np.random.rand(10)
 print(a)
 
 
-a = np.random.rand(10000000)
-b = np.random.rand(10000000)
+# a = np.random.rand(10000000)
+# b = np.random.rand(10000000)
 
 
-tic = time.time()
+# tic = time.time()
 
-c = np.dot(a, b)
+# c = np.dot(a, b)
 
-toc = time.time()
+# toc = time.time()
 
-print(1000 * (toc - tic))
+# print(1000 * (toc - tic))
+
+a = np.random.random_sample((2, 3))
+print(a)
+
+
+a = np.arange(6).reshape(3, 2)
+
+print(a)
+
+
+a = np.arange(6).reshape(-1, 2)
+
+print(a)
+
+
+
+
+a = np.arange(20).reshape(2, 10)
+
+print(a)
+
+print(a[0, 2:7:1])
