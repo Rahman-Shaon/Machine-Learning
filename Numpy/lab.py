@@ -71,10 +71,11 @@ a = np.arange(6).reshape(-1, 2)
 print(a)
 
 
-
-
 a = np.arange(20).reshape(2, 10)
 
 print(a)
 
 print(a[0, 2:7:1])
+
+
+print(a)
